@@ -31,4 +31,4 @@ Os projetos de código possuem seu próprio `package.json` e instruções espec�
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/seu-usuario/estudos-qa-e-automacao.git](https://github.com/seu-usuario/estudos-qa-e-automacao.git)
+   git clone [https://github.com/perres9/primeiro-rep-dio-pro.git](https://github.com/perres9/primeiro-rep-dio-pro.git)
